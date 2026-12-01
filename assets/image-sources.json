@@ -1,0 +1,188 @@
+{
+  "method": "Built-in image generation tool; photographic restoration from low-resolution references.",
+  "limitation": "Fine detail is AI reconstructed, not an authenticated scan of the original artwork.",
+  "assets": [
+    {
+      "name": "hero-mask",
+      "sourceAsset": "hero-mask",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Faithfully restore the supplied frontal ivory bone mask on black background at high resolution; preserve its winglike ridges, elongated central form, colors and composition. No text or added objects.",
+      "originalSize": [
+        49,
+        38
+      ],
+      "enhancedSize": [
+        1448,
+        1086
+      ]
+    },
+    {
+      "name": "bone-mask",
+      "sourceAsset": "hero-mask",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Faithfully restore the supplied frontal ivory bone mask on black background at high resolution; preserve its winglike ridges, elongated central form, colors and composition. No text or added objects.",
+      "originalSize": [
+        202,
+        48
+      ],
+      "enhancedSize": [
+        1448,
+        1086
+      ]
+    },
+    {
+      "name": "biomechanical-detail",
+      "sourceAsset": "biomechanical-sculpture",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied small blurry photograph. Faithful high-resolution restoration, not redesign. A black biomechanical lower-leg and foot sculpture, interwoven mechanical ribs and tendons, standing on a small plinth; preserve the vertical portrait framing, partial leg cropping and blurred gray and brown museum background. Preserve the subject, camera angle, composition, colors, lighting and background. Resolve blur and pixelation into natural fine texture and clear edges, avoid excessive sharpening, plastic surfaces, invented accessories, text, labels or watermark. Output 1024×1536 portrait, filling the frame with the same visual contents rather than placing a tiny reference into a blank canvas. This is a website image quality upgrade.",
+      "originalSize": [
+        202,
+        98
+      ],
+      "enhancedSize": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "name": "biomechanical-sculpture",
+      "sourceAsset": "biomechanical-sculpture",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied small blurry photograph. Faithful high-resolution restoration, not redesign. A black biomechanical lower-leg and foot sculpture, interwoven mechanical ribs and tendons, standing on a small plinth; preserve the vertical portrait framing, partial leg cropping and blurred gray and brown museum background. Preserve the subject, camera angle, composition, colors, lighting and background. Resolve blur and pixelation into natural fine texture and clear edges, avoid excessive sharpening, plastic surfaces, invented accessories, text, labels or watermark. Output 1024×1536 portrait, filling the frame with the same visual contents rather than placing a tiny reference into a blank canvas. This is a website image quality upgrade.",
+      "originalSize": [
+        94,
+        124
+      ],
+      "enhancedSize": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "name": "green-skull",
+      "sourceAsset": "green-skull",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied small blurry photograph. Faithful high-resolution restoration, not redesign. A very wide macro photograph of a skull's lower nasal area, teeth and cheekbones with muted moss-green patina, upper eye sockets cropped by the top border. Preserve the dark green mood, exact viewpoint and anatomical shape. Preserve the subject, camera angle, composition, colors, lighting and background. Resolve blur and pixelation into natural fine texture and clear edges, avoid excessive sharpening, plastic surfaces, invented accessories, text, labels or watermark. Output 2048×768 panoramic landscape, filling the frame with the same visual contents rather than placing a tiny reference into a blank canvas. This is a website image quality upgrade.",
+      "originalSize": [
+        202,
+        64
+      ],
+      "enhancedSize": [
+        2048,
+        768
+      ]
+    },
+    {
+      "name": "human-skull",
+      "sourceAsset": "human-skull",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied small blurry photograph. Faithful high-resolution restoration, not redesign. An ivory human skull photographed in three-quarter view against a pure black backdrop; preserve the angle and the natural bone geometry and dramatic warm side light. The target is a wide close-up crop, not a whole new scene. Preserve the subject, camera angle, composition, colors, lighting and background. Resolve blur and pixelation into natural fine texture and clear edges, avoid excessive sharpening, plastic surfaces, invented accessories, text, labels or watermark. Output 2048×768 panoramic landscape, filling the frame with the same visual contents rather than placing a tiny reference into a blank canvas. This is a website image quality upgrade.",
+      "originalSize": [
+        202,
+        46
+      ],
+      "enhancedSize": [
+        2048,
+        768
+      ]
+    },
+    {
+      "name": "organic-form",
+      "sourceAsset": "organic-form",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied tiny blurred photo. Faithful photographic super-resolution restoration for the existing website. A narrow central column of weathered purple-brown organic sculptural material against a black background, with fibrous folds and ridges. Preserve its abstract shape, purple-gray coloration, position and black negative space. Do not reinterpret it as a person, new animal or different object. Preserve subject geometry, crop, lighting, composition and background. Improve definition naturally without redesigning. No text, watermarks, borders, decorative additions or oversharpened outlines. Output 2048×768 panoramic landscape, filling the canvas with the restored photograph.",
+      "originalSize": [
+        202,
+        41
+      ],
+      "enhancedSize": [
+        2048,
+        768
+      ]
+    },
+    {
+      "name": "fossil-texture",
+      "sourceAsset": "fossil-texture",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied tiny blurred photo. Faithful photographic super-resolution restoration for the existing website. A macro photograph of scattered ivory bone and shell-like fossil fragments embedded in nearly black rough earth, under dim side light. Preserve the arrangement, darkness, muted cream and brown hues, and original shallow depth of field. Preserve subject geometry, crop, lighting, composition and background. Improve definition naturally without redesigning. No text, watermarks, borders, decorative additions or oversharpened outlines. Output 1536×768 wide landscape, filling the canvas with the restored photograph.",
+      "originalSize": [
+        202,
+        86
+      ],
+      "enhancedSize": [
+        1774,
+        887
+      ]
+    },
+    {
+      "name": "metal-tubes",
+      "sourceAsset": "metal-tubes",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied tiny blurred photo. Faithful photographic super-resolution restoration for the existing website. An extreme close-up of thick, parallel, smoothly curved dark silver metallic tubes, slanting from upper left toward lower right with muted blue-gray tones. Preserve their curvature, spacing, direction and shallow focus. Resolve only fine brushed metal texture and soft reflections. Preserve subject geometry, crop, lighting, composition and background. Improve definition naturally without redesigning. No text, watermarks, borders, decorative additions or oversharpened outlines. Output 2048×768 panoramic landscape, filling the canvas with the restored photograph.",
+      "originalSize": [
+        202,
+        42
+      ],
+      "enhancedSize": [
+        2048,
+        768
+      ]
+    },
+    {
+      "name": "rib-structure",
+      "sourceAsset": "rib-structure",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied small blurred photo. Restore at high resolution, keeping the visual content faithfully. A close-up photographic study of an ochre ivory rib cage, the sternum vertical in the center and curved ribs spreading to both sides on a pale gray-blue backdrop. Preserve the viewpoint, framing, number and alignment of visible ribs, original warm bone color and soft light. Preserve framing, subject, overall shapes, colors and lighting. Clarify natural material details and edges without changing the design. No text, watermark, labels, borders, excessive HDR or artificial sharpening. Output 2048×768 panoramic landscape, image filling the entire canvas.",
+      "originalSize": [
+        202,
+        75
+      ],
+      "enhancedSize": [
+        2048,
+        768
+      ]
+    },
+    {
+      "name": "architectural-detail",
+      "sourceAsset": "architectural-detail",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied small blurred photo. Restore at high resolution, keeping the visual content faithfully. A macro view of a rough tan porous bone-like organic architectural structure forming a diagonal arch from lower left toward upper right, a black hollow under the arch at right. Preserve its silhouette, muted colors, holes and structural contours; no new architecture or extra objects. Preserve framing, subject, overall shapes, colors and lighting. Clarify natural material details and edges without changing the design. No text, watermark, labels, borders, excessive HDR or artificial sharpening. Output 1280×1024 landscape, image filling the entire canvas.",
+      "originalSize": [
+        47,
+        38
+      ],
+      "enhancedSize": [
+        1402,
+        1122
+      ]
+    },
+    {
+      "name": "light-rhythm",
+      "sourceAsset": "light-rhythm",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied small blurred photo. Restore at high resolution, keeping the visual content faithfully. An abstract architectural photograph showing many evenly spaced narrow white-gray horizontal light strips across a dark black background, slightly receding, with a dark vertical edge at the right. Preserve the precise arrangement and original minimalist composition. Do not add objects or change perspective. Preserve framing, subject, overall shapes, colors and lighting. Clarify natural material details and edges without changing the design. No text, watermark, labels, borders, excessive HDR or artificial sharpening. Output 1024×1280 portrait, image filling the entire canvas.",
+      "originalSize": [
+        47,
+        59
+      ],
+      "enhancedSize": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "name": "exhibition-space",
+      "sourceAsset": "exhibition-space",
+      "mode": "built-in image generation / faithful restoration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied small blurred photo. Restore at high resolution, keeping the visual content faithfully. A dim exhibition interior viewed straight on, with warm amber illuminated rectangular display niches containing sculptural objects in the back wall, very dark surrounding walls and a shadowy floor in front. Preserve original geometry and lighting layout, no people, no signs, no extra galleries. Preserve framing, subject, overall shapes, colors and lighting. Clarify natural material details and edges without changing the design. No text, watermark, labels, borders, excessive HDR or artificial sharpening. Output 1536×1024 landscape, image filling the entire canvas.",
+      "originalSize": [
+        45,
+        31
+      ],
+      "enhancedSize": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}
