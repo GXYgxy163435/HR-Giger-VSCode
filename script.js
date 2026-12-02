@@ -108,3 +108,20 @@ lightboxImage.addEventListener('touchend', event => {
   if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) showImage(currentIndex + (dx < 0 ? 1 : -1));
   touchStart = null;
 }, { passive: true });
+
+// 时间线条目：进入视口时淡入上移；减少动效或旧浏览器下直接显示。
+const timelineItems = [...document.querySelectorAll('.timeline-item')];
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduceMotion || !('IntersectionObserver' in window)) {
+  timelineItems.forEach(item => item.classList.add('is-visible'));
+} else {
+  const timelineObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        timelineObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+  timelineItems.forEach(item => timelineObserver.observe(item));
+}
